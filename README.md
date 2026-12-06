@@ -24,12 +24,12 @@ The game has a **live global leaderboard** — every score lands on the same boa
 <tr><td>5</td><td><img src="https://t.me/i/userpic/320/CRkS3s70yrRHu1BHUwfl1kyZf8T0R-z1akjDM2FgVlrAJekfm_3Uofu3yjTE4VlB.svg" width="24" height="24" alt=""> David&nbsp;Bennet</td><td>25</td><td>$0</td><td>-</td></tr>
 <tr><td>6</td><td><img src="https://t.me/i/userpic/320/ZBbDHEuxavTHm1BQq9ReJTTltYabcqPJma1Zz6AMssmtqlfQvb3GRULreDEObqFB.svg" width="24" height="24" alt=""> Frank&nbsp;Lewis</td><td>16</td><td>$0</td><td>-</td></tr>
 <tr><td>7</td><td><img src="https://t.me/i/userpic/320/WDyzbCI5KWZ3KK7Zx_pVUSVobvG9qRrhzzOmlJjNMmBD_3N9GNiftLkYSru5J1qS.svg" width="24" height="24" alt=""> NeonWhale</td><td>15</td><td>$0</td><td>-</td></tr>
-<tr><td>8</td><td><img src="https://t.me/i/userpic/320/gJ4YINZ1wyIJCHcdywfsEyUtXNpYk2025Yk2GTOyyLkPPRAwKFZHwXBgqXkpqvJE.svg" width="24" height="24" alt=""> Stephanie&nbsp;Campbell</td><td>12</td><td>$0</td><td>-</td></tr>
-<tr><td>9</td><td><img src="https://t.me/i/userpic/320/Yup8yUidlCL0T_XfpogizYIYK1aFlid_dxHFO7t6FxU422YSdeP9rktq7b-2_8Gv.svg" width="24" height="24" alt=""> Bowen&nbsp;Wood</td><td>12</td><td>$0</td><td>-</td></tr>
-<tr><td>10</td><td><img src="https://t.me/i/userpic/320/gU0fg2RYg9lLhxPLuaSik6zPfTe6FpGRS5XPN_3cKPfqxrG1T6653zA6qY1G6zqf.svg" width="24" height="24" alt=""> Alexander</td><td>9</td><td>$0</td><td>-</td></tr>
+<tr><td>8</td><td><img src="https://t.me/i/userpic/320/gU0fg2RYg9lLhxPLuaSik6zPfTe6FpGRS5XPN_3cKPfqxrG1T6653zA6qY1G6zqf.svg" width="24" height="24" alt=""> Alexander</td><td>13</td><td>$0</td><td>-</td></tr>
+<tr><td>9</td><td><img src="https://t.me/i/userpic/320/gJ4YINZ1wyIJCHcdywfsEyUtXNpYk2025Yk2GTOyyLkPPRAwKFZHwXBgqXkpqvJE.svg" width="24" height="24" alt=""> Stephanie&nbsp;Campbell</td><td>12</td><td>$0</td><td>-</td></tr>
+<tr><td>10</td><td><img src="https://t.me/i/userpic/320/Yup8yUidlCL0T_XfpogizYIYK1aFlid_dxHFO7t6FxU422YSdeP9rktq7b-2_8Gv.svg" width="24" height="24" alt=""> Bowen&nbsp;Wood</td><td>12</td><td>$0</td><td>-</td></tr>
 </table>
 
-_Last updated: 06 Dec 2026, 10:03 (Dhaka time) - refreshes every ~5 minutes._
+_Last updated: 06 Dec 2026, 19:14 (Dhaka time) - refreshes every ~5 minutes._
 <!-- LEADERBOARD:END -->
 
 - 🤖 Play inside **Telegram** and your **Telegram name appears automatically** — no sign-up, no typing
@@ -43,7 +43,7 @@ Every week, the **Top 3 players** on the leaderboard split a **$100 giveaway**: 
 ⏰ **Ends:** every **Sunday at 11:59 PM (Dhaka time, UTC+6)** — this week's giveaway ends **Sunday, 22 November 2026, 11:59 PM**. A live countdown also runs inside the game.
 
 <!-- GIVEAWAY:START -->
-⏳ **Time left this week: 0d 13:56:07** - ends **Sunday, 06 December 2026, 11:59 PM (Dhaka time)**
+⏳ **Time left this week: 0d 04:45:50** - ends **Sunday, 06 December 2026, 11:59 PM (Dhaka time)**
 <!-- GIVEAWAY:END -->
 Play, climb the board, and stay in the Top 3 when the week ends!
 
