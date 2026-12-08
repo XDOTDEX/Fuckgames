@@ -29,7 +29,7 @@ The game has a **live global leaderboard** — every score lands on the same boa
 <tr><td>10</td><td><img src="https://t.me/i/userpic/320/Yup8yUidlCL0T_XfpogizYIYK1aFlid_dxHFO7t6FxU422YSdeP9rktq7b-2_8Gv.svg" width="24" height="24" alt=""> Bowen&nbsp;Wood</td><td>12</td><td>$0</td><td>-</td></tr>
 </table>
 
-_Last updated: 07 Dec 2026, 18:02 (Dhaka time) - refreshes every ~5 minutes._
+_Last updated: 08 Dec 2026, 07:47 (Dhaka time) - refreshes every ~5 minutes._
 <!-- LEADERBOARD:END -->
 
 - 🤖 Play inside **Telegram** and your **Telegram name appears automatically** — no sign-up, no typing
@@ -43,7 +43,7 @@ Every week, the **Top 3 players** on the leaderboard split a **$100 giveaway**: 
 ⏰ **Ends:** every **Sunday at 11:59 PM (Dhaka time, UTC+6)** — this week's giveaway ends **Sunday, 22 November 2026, 11:59 PM**. A live countdown also runs inside the game.
 
 <!-- GIVEAWAY:START -->
-⏳ **Time left this week: 6d 05:57:53** - ends **Sunday, 13 December 2026, 11:59 PM (Dhaka time)**
+⏳ **Time left this week: 5d 16:12:21** - ends **Sunday, 13 December 2026, 11:59 PM (Dhaka time)**
 <!-- GIVEAWAY:END -->
 Play, climb the board, and stay in the Top 3 when the week ends!
 
